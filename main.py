@@ -10,19 +10,17 @@ from pathlib import Path
 
 OUTPUT_NAME = "entry.txt"
 
-THANK_YOU = """The hall has emptied.
-Your coat is on the third chair from the door.
+THANK_YOU = """The last pair is done.
+Someone left your side of the table as it was:
+the cup turned, the chair pulled out,
+a clean place where your hand had been.
 
-Someone has turned your cup
-so the handle waits on the right.
-Outside, the street has gone wet.
-A bus exhales at the corner,
-then takes the whole hill home.
+In the yard the hose has stopped.
+The grass keeps what it was given
+and gives it back by morning.
 
-Leave the page open.
-It will keep your place.
-The cup will keep its warmth a while.
-So will the chair.
+Nothing here needs an answer.
+The house is keeping your place.
 """
 
 
